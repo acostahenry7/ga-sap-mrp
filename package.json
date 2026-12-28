@@ -4,6 +4,8 @@
   "description": "Friendly MRP module for SAP B1",
   "main": "index.js",
   "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
     "test": "nodemon src/index.js"
   },
   "author": "",
